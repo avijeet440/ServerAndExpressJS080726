@@ -1,0 +1,19 @@
+{
+  "name": "serverandexpressjs080726",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^8.19.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
